@@ -26,6 +26,30 @@ This screener answers that, with the evidence shown next to every rank.
 - Scorecard / Receipts: tracks the 7 Dec 2026 snapshot cohort against the median of the full 60-token universe, including tokens that disappeared. Small cohorts are not statistical proof, and bad results are shown as they are.
 - Search, filters, sorting, live refresh, CSV export, and Copy top 10.
 
+## How CoinGecko API is used
+
+| Feature | Endpoint | Source |
+|---|---|---|
+| Universe, price, market cap, FDV, 24h volume, changes, ATH, supply, sparkline | `/coins/markets` (category `solana-ecosystem`) | CoinGecko API |
+| Coin-to-Solana-mint mapping | `/coins/list` (with `include_platform=true`) | CoinGecko API |
+| Top DEX pools, volume windows, buys/sells, liquidity, pool age | `/networks/solana/tokens/{mint}` + pool endpoints | GeckoTerminal (CoinGecko on-chain data) |
+
+The app calls the keyless public API by default. No API key is shipped with the app and no key is ever put in front-end code: the optional key field in the app is purely user input, kept in tab memory only, and is never committed to this repo. A leaked key can disqualify the entry, so the key stays with the user.
+
+Note, checked 8 Dec 2026: the keyless GeckoTerminal token-info endpoint returns name, symbol, decimals, supply, price, FDV, reserve and volume, but NOT mint authority, freeze authority, holder count or GT Score, so those fields cannot be added without a paid key or another data source.
+
+## How Solana is used
+
+Solana is the whole universe of this screener, not a label on top:
+
+- Only Solana-ecosystem tokens with market cap at most $100M are ranked; stablecoins are excluded in two layers (known stablecoin symbols, plus any name/symbol ending in USD or a price in the $0.98-$1.02 peg band with near-zero 7d change).
+- CoinGecko and GeckoTerminal data are joined by Solana mint address, not by symbol, because duplicate tickers are common on Solana.
+- DEX data comes from Solana pools (Raydium, Orca and others via GeckoTerminal): top pool, volume windows, liquidity/reserve, pool age, DEX id.
+- Every token links out to trade on Jupiter and to its Solscan page, and the mint address can be copied from the audit panel.
+- This is an Analytics (reading and assessing) tool: it reads and scores the market, it does not trade, hold funds or execute swaps. The Jupiter button is only a link out.
+
+Why the ranked count is lower than 60: the app screens 60 tokens, then drops stablecoins, tokens whose mint cannot be joined, red Liquidity Trap tokens (exit cost $1K at or above 5%) and tokens whose exit cost cannot be verified. The live count (for example 44-46 ranked of 60 screened) is shown in the Data coverage panel in the app.
+
 ## Data and architecture
 
 - CoinGecko API (`/coins/markets`, category `solana-ecosystem`): price, market cap, FDV, 24h volume, 1h / 24h / 7d / 30d change, ATH, supply, 24h range, 7-day sparkline.

@@ -33,6 +33,9 @@ Built for the CoinGecko Long Tail hackathon (Superteam x CoinGecko API), track A
 - Stablecoin filter, second layer: JupUSD ($0.9989) reached #1 live on 8 Dec 2026 (score 84/100) because the old symbol list did not include it. New `isStable()` excludes known stablecoin symbols, any name/symbol ending in USD, and any token priced $0.98-$1.02 with near-zero 7d/24h change. Verified: JupUSD and USDC excluded, ARC and STONK kept.
 - Score note: scores are absolute (0-100 from fixed component weights), not re-normalised per universe, so a token's score is comparable across days; the universe count shown (e.g. 44/60) is the number passing the cap/volume/stablecoin filters with a DEX pool join.
 
+## v9 — 8 Dec 2026
+- Claude round 7 fixes (README only, no app code): added "How CoinGecko API is used" (endpoint table + no-key-shipped note) and "How Solana is used" (mint join, Solana pools, Jupiter/Solscan links, Analytics angle), plus why the ranked count is below 60. Mint/freeze authority + holders + GT Score checked against the keyless GeckoTerminal token-info endpoint on 8 Dec 2026 and NOT added: that endpoint does not return those fields.
+
 ## v8 — 8 Dec 2026
 - Brief-compliance fix (found on full re-check 14:17 WIB): README now references `.env.example` in How to run, Provenance updated to v1-v7, and a Screenshots section added with 2 frames from the demo-video recording of the live app. No app code changed.
 
