@@ -64,7 +64,7 @@ Open `index.html` in a browser. No build step, no server, no install. For live d
 
 ## Attribution
 
-Data by CoinGecko API. DEX data via GeckoTerminal.
+Data powered by CoinGecko API (https://www.coingecko.com/en/api). On-chain data powered by GeckoTerminal (https://www.geckoterminal.com). Attribution placed next to the data it describes, per the CoinGecko Attribution Guide.
 
 ## Submit
 
