@@ -1,0 +1,35 @@
+# Changelog — Solana Long Tail Screener
+
+Built for the CoinGecko Long Tail hackathon (Superteam x CoinGecko API), track Analytics/Data/Media, by team @stoploss44 (Lukman Hakim).
+
+## v1 — 8 Dec 2026
+- Small-cap Solana screener, market cap at most $100M, stablecoins excluded.
+- CoinGecko `/coins/markets` (solana-ecosystem) joined to GeckoTerminal DEX data by mint.
+- Transparent score 0-100: 35 volume growth, 30 liquidity, 20 turnover, 15 momentum.
+- Search, filters, sorting, live refresh, CSV export, optional API-key field (tab memory only).
+
+## v2 — 8 Dec 2026
+- Tail Heat Index, top-3 podium with 7-day sparkline, Tail Radar bubble map.
+- Automatic insights, 6 signal archetypes, presets, pin up to 3 tokens to compare.
+- Liquidity grade A-D, buy-pressure meter, per-token audit with exit cost $100/$1K/$10K.
+
+## v3 — 8 Dec 2026
+- Request queue concurrency 1, exponential backoff + jitter on 429, cache TTL.
+- Data age + stale/partial/snapshot banners, dated snapshot fallback (60 tokens, fetched 2026-12-07T19:07Z).
+- CoinGecko aggregate volume and DEX pool volume labelled separately, never summed.
+- Attribution "Data by CoinGecko API" in footer and every data panel.
+- Default narrative: Top 10 today + why + $1K exit cost; radar/archetypes/presets behind Advanced tab.
+
+## v4 — 8 Dec 2026
+- Red Liquidity Trap tokens (exit $1K 5%+) and tokens without verified exit estimate excluded from Top 10/podium.
+- Trap tiers: yellow 2% to under 5%, red 5% or more. Snapshot distribution 7 Dec: 5 yellow, 11 red, 36 below 2%, 8 exit unknown.
+- Data coverage panel (mint-join success / dropped / GeckoTerminal match).
+- Scorecard/Receipts tracking the 7 Dec 2026 cohort against live data, including disappeared tokens and bad results.
+
+## v5 — 8 Dec 2026
+- Tentang / Metodologi section in the main flow, before Top 10: what was built, what long-tail tokens are, how the app works, purpose, and honest risks.
+
+## Repo note — 8 Dec 2026
+- Original repo under Stoploss44 became inaccessible to the public due to an account restriction (public 404, verified via web logout and GitHub API).
+- Repository recreated under Stoploss45407 from the same source files on 8 Dec 2026, commit c0285ec, then updated with Provenance, this CHANGELOG, and .env.example.
+- Live demo: https://neon-wisp-4cd2e6.netlify.app/

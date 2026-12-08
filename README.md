@@ -4,6 +4,10 @@ A screener for small Solana tokens, ranked by volume growth and liquidity, built
 
 Live data by CoinGecko API. This is not financial advice.
 
+## Provenance
+
+Built by team @stoploss44 (Lukman Hakim). v1 built 8 Dec 2026, v2 the same day, v3-v5 the same day — see CHANGELOG.md for dates. Our original GitHub account (Stoploss44) became inaccessible to the public due to an account restriction, so the repository was recreated under Stoploss45407 from the same source files. Same team, same builder. Live demo: https://neon-wisp-4cd2e6.netlify.app/
+
 ## Problem
 
 Long-tail Solana tokens move fast and die fast. Most screeners only show what is already up. The question that matters for a trader is different: which small token is growing in volume, still has healthy liquidity, and can actually be exited at a fair price?
