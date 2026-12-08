@@ -29,6 +29,10 @@ Built for the CoinGecko Long Tail hackathon (Superteam x CoinGecko API), track A
 ## v5 — 8 Dec 2026
 - Tentang / Metodologi section in the main flow, before Top 10: what was built, what long-tail tokens are, how the app works, purpose, and honest risks.
 
+## v6 — 8 Dec 2026
+- Stablecoin filter, second layer: JupUSD ($0.9989) reached #1 live on 8 Dec 2026 (score 84/100) because the old symbol list did not include it. New `isStable()` excludes known stablecoin symbols, any name/symbol ending in USD, and any token priced $0.98-$1.02 with near-zero 7d/24h change. Verified: JupUSD and USDC excluded, ARC and STONK kept.
+- Score note: scores are absolute (0-100 from fixed component weights), not re-normalised per universe, so a token's score is comparable across days; the universe count shown (e.g. 44/60) is the number passing the cap/volume/stablecoin filters with a DEX pool join.
+
 ## Repo note — 8 Dec 2026
 - Original repo under Stoploss44 became inaccessible to the public due to an account restriction (public 404, verified via web logout and GitHub API).
 - Repository recreated under Stoploss45407 from the same source files on 8 Dec 2026, commit c0285ec, then updated with Provenance, this CHANGELOG, and .env.example.
