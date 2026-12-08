@@ -2,11 +2,11 @@
 
 A screener for small Solana tokens, ranked by volume growth and liquidity, built for the CoinGecko Long Tail hackathon (Superteam x CoinGecko API), track Analytics/Data/Media.
 
-Live data by CoinGecko API. This is not financial advice.
+Live data powered by CoinGecko API. This is not financial advice.
 
 ## Provenance
 
-Built by team @stoploss44 (Lukman Hakim). v1 built 8 Dec 2026, v2 the same day, v3-v5 the same day — see CHANGELOG.md for dates. Our original GitHub account (Stoploss44) became inaccessible to the public due to an account restriction, so the repository was recreated under Stoploss45407 from the same source files. Same team, same builder. Live demo: https://solana-long-tail-screener.netlify.app/
+Built by team @stoploss44 (Lukman Hakim). v1-v7 all built 8 Dec 2026 — see CHANGELOG.md for dates. Our original GitHub account (Stoploss44) became inaccessible to the public due to an account restriction, so the repository was recreated under Stoploss45407 from the same source files. Same team, same builder. Live demo: https://solana-long-tail-screener.netlify.app/
 
 ## Problem
 
@@ -48,6 +48,15 @@ With the free Analyst key (Pro API), the app can use `https://pro-api.coingecko.
 ## How to run
 
 Open `index.html` in a browser. No build step, no server, no install. For live data the browser needs internet access to api.coingecko.com and GeckoTerminal. If the APIs are unreachable, the dated snapshot fallback is shown instead.
+
+Optional API key: copy `.env.example` to `.env` and put your CoinGecko Pro API key there if you have one. The app itself never reads `.env` (it is a static single file) — enter the key only in the app's optional API key field, which keeps it in tab memory only. Leave it empty to use the keyless public API. Never put a real key in this repo.
+
+## Screenshots
+
+![Top 10 today](screenshots/top10.png)
+![Per-token audit with exit cost](screenshots/audit.png)
+
+Frames from the demo video recording of the live app (v2 footage; current live version is v7, same layout, attribution now reads "Data powered by CoinGecko API").
 
 ## How this differs from a reference recipe
 
