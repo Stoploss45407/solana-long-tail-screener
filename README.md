@@ -6,7 +6,7 @@ Live data by CoinGecko API. This is not financial advice.
 
 ## Provenance
 
-Built by team @stoploss44 (Lukman Hakim). v1 built 8 Dec 2026, v2 the same day, v3-v5 the same day — see CHANGELOG.md for dates. Our original GitHub account (Stoploss44) became inaccessible to the public due to an account restriction, so the repository was recreated under Stoploss45407 from the same source files. Same team, same builder. Live demo: https://neon-wisp-4cd2e6.netlify.app/
+Built by team @stoploss44 (Lukman Hakim). v1 built 8 Dec 2026, v2 the same day, v3-v5 the same day — see CHANGELOG.md for dates. Our original GitHub account (Stoploss44) became inaccessible to the public due to an account restriction, so the repository was recreated under Stoploss45407 from the same source files. Same team, same builder. Live demo: https://solana-long-tail-screener.netlify.app/
 
 ## Problem
 

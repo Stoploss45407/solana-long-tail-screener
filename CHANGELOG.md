@@ -32,4 +32,4 @@ Built for the CoinGecko Long Tail hackathon (Superteam x CoinGecko API), track A
 ## Repo note — 8 Dec 2026
 - Original repo under Stoploss44 became inaccessible to the public due to an account restriction (public 404, verified via web logout and GitHub API).
 - Repository recreated under Stoploss45407 from the same source files on 8 Dec 2026, commit c0285ec, then updated with Provenance, this CHANGELOG, and .env.example.
-- Live demo: https://neon-wisp-4cd2e6.netlify.app/
+- Live demo: https://solana-long-tail-screener.netlify.app/
