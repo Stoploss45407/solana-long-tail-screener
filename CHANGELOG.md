@@ -2,6 +2,11 @@
 
 Built for the CoinGecko Long Tail hackathon (Superteam x CoinGecko API), track Analytics/Data/Media, by team @stoploss44 (Lukman Hakim).
 
+## v10 — 14 Dec 2026
+- Snapshot fallback refreshed with fresh data fetched 2026-12-14T02:39:41Z (09:39 WIB) from the same endpoints the app uses: CoinGecko `/coins/markets` (solana-ecosystem) + `/coins/list` mint map + GeckoTerminal pool data, 60/60 tokens matched. Only the snapshot block and its date labels changed; app logic unchanged.
+- 14 Dec snapshot: Tail Heat Index 40 Cool, 51 of 60 tokens shown, Top 1 SPCX 84/100 with $1K exit cost 0.08%; trap split 13 red, 6 yellow, 37 below 2%, 4 exit unknown.
+- Final demo video re-recorded 14 Dec 2026 (2:11) with generic narration and a recorded-date overlay.
+
 ## v1 — 8 Dec 2026
 - Small-cap Solana screener, market cap at most $100M, stablecoins excluded.
 - CoinGecko `/coins/markets` (solana-ecosystem) joined to GeckoTerminal DEX data by mint.

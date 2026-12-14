@@ -6,7 +6,7 @@ Live data powered by CoinGecko API. This is not financial advice.
 
 ## Provenance
 
-Built by team @stoploss44 (Lukman Hakim). v1-v7 all built 8 Dec 2026 — see CHANGELOG.md for dates. Our original GitHub account (Stoploss44) became inaccessible to the public due to an account restriction, so the repository was recreated under Stoploss45407 from the same source files. Same team, same builder. Live demo: https://solana-long-tail-screener.netlify.app/
+Built by team @stoploss44 (Lukman Hakim). v1-v9 all built 8 Dec 2026; snapshot fallback refreshed 14 Dec 2026 (v10) — see CHANGELOG.md for dates. Our original GitHub account (Stoploss44) became inaccessible to the public due to an account restriction, so the repository was recreated under Stoploss45407 from the same source files. Same team, same builder. Live demo: https://solana-long-tail-screener.netlify.app/
 
 ## Problem
 
@@ -23,7 +23,7 @@ This screener answers that, with the evidence shown next to every rank.
 - Podium top-3 with 7-day sparkline, Tail Heat Index, 6 signal archetypes, presets, and pin up to 3 tokens to compare head-to-head.
 - Per-token audit: integrity checks, volume pace per window, pool structure, market structure, and estimated exit cost for $100 / $1K / $10K.
 - Liquidity Trap badge, two tiers: yellow for $1K exit cost 2% to under 5%, red for 5% or more. Red-trap tokens and tokens with unverified exit cost do not enter the Top 10 or podium.
-- Scorecard / Receipts: tracks the 7 Dec 2026 snapshot cohort against the median of the full 60-token universe, including tokens that disappeared. Small cohorts are not statistical proof, and bad results are shown as they are.
+- Scorecard / Receipts: tracks the 14 Dec 2026 snapshot cohort against the median of the full 60-token universe, including tokens that disappeared. Small cohorts are not statistical proof, and bad results are shown as they are.
 - Search, filters, sorting, live refresh, CSV export, and Copy top 10.
 
 ## How CoinGecko API is used
@@ -48,7 +48,7 @@ Solana is the whole universe of this screener, not a label on top:
 - Every token links out to trade on Jupiter and to its Solscan page, and the mint address can be copied from the audit panel.
 - This is an Analytics (reading and assessing) tool: it reads and scores the market, it does not trade, hold funds or execute swaps. The Jupiter button is only a link out.
 
-Why the ranked count is lower than 60: the app screens 60 tokens, then drops stablecoins, tokens whose mint cannot be joined, red Liquidity Trap tokens (exit cost $1K at or above 5%) and tokens whose exit cost cannot be verified. The live count (for example 44-46 ranked of 60 screened) is shown in the Data coverage panel in the app.
+Why the ranked count is lower than 60: the app screens 60 tokens, then drops stablecoins, tokens whose mint cannot be joined, red Liquidity Trap tokens (exit cost $1K at or above 5%) and tokens whose exit cost cannot be verified. The live count (for example 51 shown of 60 screened in the 14 Dec 2026 snapshot) is shown in the Data coverage panel in the app.
 
 ## Data and architecture
 
@@ -80,7 +80,7 @@ Optional API key: copy `.env.example` to `.env` and put your CoinGecko Pro API k
 ![Top 10 today](screenshots/top10.png)
 ![Per-token audit with exit cost](screenshots/audit.png)
 
-Frames from the demo video recording of the live app (v2 footage; current live version is v7, same layout, attribution now reads "Data powered by CoinGecko API").
+Frames from the demo video recording of the live app (v2 footage; current version is v10, same layout, attribution reads "Data powered by CoinGecko API", snapshot refreshed 14 Dec 2026).
 
 ## How this differs from a reference recipe
 
